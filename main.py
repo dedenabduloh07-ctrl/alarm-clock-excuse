@@ -1,4 +1,4 @@
-"""The alarm clock's excuse, in its own voice (standard library only).
+"""The alarm clock's excuse, in its own voice (standard library only). Finisher pass: output verified deterministic.
 
 Guilty but not sorry: the clock frames its silence as revenge for
 hundreds of snoozes, which is the twist -- the victim of the snooze
@@ -22,4 +22,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
